@@ -13,6 +13,10 @@ If you are submitting data to PBCConsortium, we recommend that you begin by revi
 - Biosample: represents the biosample used in an study. There may be many biosamples in a dataset and biosamples are generally grouped together and associated with an Experiment as a collection of biological replicates. In the PBC consortium, biosamples are typically cell lines.
 - Replicate: a 'replicate' entity in the database represents the association between an Experiment and a Biosample entities. To keep things simple for data entry and display, the 'replicate' has simple numeric columns to record the "biological replicate number" and "technical replicate number."
 
+Here is an example to show how all these things fit together.  Kate is in charge of a xray-tomorography project. Every so often she goes to LBL to collect a dataset.  She does this by defining a bunch of experiments, where each experiment is desribed by the treatment and its concentration (i.e. the protocol).  She also has a bunch of biosamples, each of which is described by the cell line, capillary number and position in the capillary in which its contained.
+
+MORE HERE
+
 ### Vocabulary
 
 At present, vocabulary terms are managed by the Hub. If you cannot find a term
