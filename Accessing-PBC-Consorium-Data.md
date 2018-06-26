@@ -17,7 +17,7 @@ When you click the link, you’ll see a Globus login page where you choose your 
 * Google
 * ORCID iD
 
-![Login page](https://github.com/informatics-isi-edu/gudmap-rbk/tree/master/wiki_images/globus_signup/globus_signup0.jpeg)
+![Login page](wiki_images/gudmap-rbk/tree/master/wiki_images/globus_signup/globus_signup0.jpeg)
 
 **NOTE:** If you see a page like the screenshot below and have an account you've used before with Globus, go ahead and click "Link to existing account". If not, click "No thanks, continue." (Note that if you have logged into Globus before and login with the same credentials, you’ll skip directly to Step 5.)
 
