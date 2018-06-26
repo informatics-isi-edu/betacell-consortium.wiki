@@ -10,8 +10,7 @@ The data management system is currently located at https://pbcconsortium.isrd.is
 
 You will need to log into the site to use the system.  You can use your USC ITS account to get to the system.  However, you will need to be registered.  
 
-To register to use the system, go to this link: https://www.globus.org/app/groups/6a96ec62-7032-11e8-9132-0a043b872764
-
+To register to use the system, follow the registration instructions here: [Accessing PBC Data](https://github.com/informatics-isi-edu/betacell-consortium/wiki/Accessing-PBC-Consorium-Data)
 
 
 This will require you to request access.  You 
