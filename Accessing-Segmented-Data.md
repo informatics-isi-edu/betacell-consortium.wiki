@@ -14,7 +14,7 @@ You can use the faceted filtering on the left to zero in on the models you are i
 
 At that point you have two options:
 
-1.  If you select the value in the “Replicant” column you will be taken to the replicant page which includes an interactive visualization of the model as well as providing access to details about other data that is associated with the observation, including the source MRC files (The icons in the left actions column let you look at and adjust details of the model).
+1.  If you select the view icon you will be able to see and interact with the model directly as well as see more details about it and even edit values in the mode..
 
 ![model](https://github.com/informatics-isi-edu/betacell-consortium/blob/master/wiki_images/surface-models/model.png)
 
