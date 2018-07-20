@@ -13,3 +13,4 @@ You will need to log into the site to use the system.  You can use your USC ITS 
 To register to use the system, follow the registration instructions here: [Accessing PBC Data](https://github.com/informatics-isi-edu/betacell-consortium/wiki/Accessing-PBC-Consorium-Data)
 
 **Database high level overview**
+![](https://raw.githubusercontent.com/informatics-isi-edu/betacell-consortium/master/PBC%20table%20schema%20diagram.png)
