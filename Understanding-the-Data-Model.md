@@ -20,7 +20,7 @@ MORE HERE
 ### Vocabulary
 
 At present, vocabulary terms are managed by the Hub. If you cannot find a term
-you need in order to describe your data, please contact [FaceBase Help](mailto:help@facebase.org).
+you need in order to describe your data, please contact [PBC Slack channel](https://pbcconsortium.slack.com/).
 
 We are currently working on a major overhaul of our vocabulary terms and data structures. We will 
 update this documentation when the revised vocabulary is released on the site.
