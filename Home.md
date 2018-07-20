@@ -12,12 +12,4 @@ You will need to log into the site to use the system.  You can use your USC ITS 
 
 To register to use the system, follow the registration instructions here: [Accessing PBC Data](https://github.com/informatics-isi-edu/betacell-consortium/wiki/Accessing-PBC-Consorium-Data)
 
-Database high level overview
-================================
-![](https://raw.githubusercontent.com/informatics-isi-edu/betacell-consortium/master/PBC%20table%20schema%20diagram.png)
 
-Data model
-==========
-* Dataset: represents a unit of data collected and submitted to the PBC betacell site. Typically, a dataset represents a whole or a logical unit of an investigation (i.e., a study within an overall investigation/project).
-* Experiment (a.k.a., assay): represents a an experiment at a fine-grained unit of detail. It is intended to broadly cover multiple "bioinformatics" (i.e., sequencing or array) and imaging (i.e., various forms of microscopy) assay types. An experiment will generally be conduct on multiple biosample.
-* Biosample: represents the biosample used in an study. There may be many biosamples in a dataset and biosamples are generally grouped together and associated with an Experiment. The 'biosample' here is only the metadata used to describe the physical samples used in your experiments.
