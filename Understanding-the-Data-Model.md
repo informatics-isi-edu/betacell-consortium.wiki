@@ -8,10 +8,10 @@ If you are submitting data to PBCConsortium, we recommend that you begin by revi
 - Person: a directory of persons (name, email, etc.)
   - a person is related to the project as an investigator or a member
 - Dataset: represents a unit of data collected and submitted to the PBC Consortium site. Typically, a dataset represents a whole or a logical unit of an investigation (i.e., a study within an overall investigation/project).
-- Experiment (a.k.a., assay): represents a an experiment at a fine-grained unit of detail. It is intended to broadly cover multiple "bioinformatics" (i.e., sequencing or array) and imaging (i.e., various forms of microscopy) assay types. An experiment will generally be conduct on multiple biological replicates. An experiment may reference another experiment as its "control."  
+- Experiment (a.k.a., assay): represents a an experiment at a fine-grained unit of detail. It is intended to broadly cover multiple "bioinformatics" (i.e., sequencing or array) and imaging (i.e., various forms of microscopy) assay types. An experiment will generally be conduct on multiple biosample. An experiment may reference another experiment as its "control."  
 - Protocol: A protocol is the description of what steps are takes to create the data for an experiment. 
-- Biosample: represents the biosample used in an study. There may be many biosamples in a dataset and biosamples are generally grouped together and associated with an Experiment as a collection of biological replicates. In the PBC consortium, biosamples are typically cell lines.
-- Replicate: a 'replicate' entity in the database represents the association between an Experiment and a Biosample entities. To keep things simple for data entry and display, the 'replicate' has simple numeric columns to record the "biological replicate number" and "technical replicate number."
+- Biosample: represents the biosample used in an study. There may be many biosamples in a dataset and biosamples are generally grouped together and associated with an Experiment. In the PBC consortium, biosamples are typically cell lines.
+
 
 Here is an example to show how all these things fit together.  Kate is in charge of a xray-tomorography project. Every so often she goes to LBL to collect a dataset.  She does this by defining a bunch of experiments, where each experiment is desribed by the treatment and its concentration (i.e. the protocol).  She also has a bunch of biosamples, each of which is described by the cell line, capillary number and position in the capillary in which its contained.
 
@@ -42,3 +42,6 @@ Thumbnails can also be uploaded and displayed directly on the main page of your 
 
 Thumbnails, Tracks, and Surface Models (excluding human subjects data) are publicly available without login to the site.
 
+### Database high level overview
+
+![](https://raw.githubusercontent.com/informatics-isi-edu/betacell-consortium/master/PBC%20table%20schema%20diagram.png)
