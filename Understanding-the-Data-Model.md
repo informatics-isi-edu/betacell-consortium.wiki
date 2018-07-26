@@ -1,4 +1,6 @@
+### Database high level overview
 
+![](https://raw.githubusercontent.com/informatics-isi-edu/betacell-consortium/master/PBC%20table%20schema%20diagram.png)
 
 ### Data model
 
@@ -43,6 +45,3 @@ Thumbnails can also be uploaded and displayed directly on the main page of your 
 
 Thumbnails, Tracks, and Surface Models (excluding human subjects data) are publicly available without login to the site.
 
-### Database high level overview
-
-![](https://raw.githubusercontent.com/informatics-isi-edu/betacell-consortium/master/PBC%20table%20schema%20diagram.png)
