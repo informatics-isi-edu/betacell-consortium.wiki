@@ -17,13 +17,6 @@ Then you do need to:
 3. You will get back an identifier for the resulting back in the form of ark:/99999/fk41IHWQvT5XSjb
 4. From the command line type:
 
-      ``bdbag ark:/99999/fk41IHWQvT5XSjb``
-
-    This will result in a zip file being created directory you run bdbag from.  Look for the file name, it will be something like "Collection.zip"
-    Then type:
- 
-     ``bdbag Collection``
-
-     ``bdbag --validate full --fetch missing``
+      ``bdbag-utils fetch ark:/99999/fk41IHWQvT5XSjb``
 
 5. The files that you want will now be on your local machine.
