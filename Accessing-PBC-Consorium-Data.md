@@ -7,7 +7,7 @@ Click on the appropriate link below to request joining that group:
 | Group_Name_and_Link      | Description                                                                                                                                                                                                                                                                                                                                                                                                            |
 |-----------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | [pbcconsortium](https://www.globus.org/app/groups/aa5a2f6e-53e8-11e8-b60b-0a7c735d220a/about) | This group provides access to PBC consortium data.   |
-| [pbcconsortium-writers](https://www.globus.org/app/groups/6a96ec62-7032-11e8-9132-0a043b872764/about) | This group provides the ability for PBC Consortium members to add and edit data on the Data Browser. |
+| [pbcconsortium-writers](https://app.globus.org/groups/6a96ec62-7032-11e8-9132-0a043b872764/about) | This group provides the ability for PBC Consortium members to add and edit data on the Data Browser. |
 
 ## Step 2: Choose how to log in
 
@@ -54,5 +54,4 @@ You’ll receive an email notification that your membership is pending.
 Note that the "About" tab of the group's page should include a description of what you may access.
 
 **If you have any problems or questions, please email us at**
-
 
